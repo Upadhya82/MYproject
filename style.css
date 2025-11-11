@@ -1,0 +1,314 @@
+:root {
+    --primary: #4f46e5;
+    --primary-hover: #4338ca;
+    --bg-light: #f3f4f6;
+    --text-dark: #1f2937;
+    --white: #ffffff;
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+nav {
+    background: var(--white);
+    box-shadow: var(--shadow);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+nav .nav-links a {
+    color: var(--text-dark);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav .nav-links a:hover {
+    color: var(--primary);
+}
+
+/* Main Container */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1, h2 { color: var(--text-dark); }
+
+/* Event Cards Grid */
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.event-card {
+    background: var(--white);
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+.event-card h3 {
+    margin-top: 0;
+    color: var(--primary);
+}
+
+.event-details {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+/* Forms */
+.form-container {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    max-width: 400px;
+    margin: 40px auto;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+    /* ADD THIS LINE: */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    /* ADD THIS LINE: */
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2); /* A soft blue glow */
+}
+
+/* Buttons */
+button, .btn {
+    background-color: var(--primary);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    /* width: 100%; */ /* <-- DELETED */
+    transition: background-color 0.3s;
+}
+
+button:hover, .btn:hover {
+    background-color: var(--primary-hover);
+}
+
+/* Utilities */
+.error { color: #dc2626; background: #fee2e2; padding: 10px; border-radius: 6px; text-align: center; }
+.success { color: #059669; background: #d1fae5; padding: 10px; border-radius: 6px; text-align: center; }
+.text-center { text-align: center; }
+
+/* Hero Section */
+/* Hero Section */
+.hero {
+    /* NEW PROPERTIES: */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/campus-bg.jpg');
+    background-size: cover;
+    background-position: center;
+
+    /* These are the same as before */
+    color: var(--white);
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: var(--white); /* Overrides the default h1, h2 color */
+}
+
+.hero p {
+    font-size: 1.25rem;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+.hero-cta {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* New Secondary Button Style (for hero) */
+.btn.btn-secondary {
+    background: transparent;
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.btn.btn-secondary:hover {
+    background: var(--white);
+    color: var(--primary);
+}
+
+/* Section Title */
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    color: var(--text-dark);
+    margin-top: 40px; /* Adds space above the title */
+    margin-bottom: 30px; /* Adds space below the title */
+}
+
+/* Footer */
+footer {
+    background-color: var(--text-dark);
+    color: var(--bg-light);
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 60px; /* Pushes footer down from content */
+}
+.admin-form-container {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    margin: 40px auto;
+}
+
+.admin-form-container h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.admin-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 columns */
+    gap: 20px;
+}
+
+.admin-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.admin-form .form-group-full {
+    grid-column: 1 / -1; /* Make this field span both columns */
+}
+
+.login-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 900px;
+    margin: 40px auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    overflow: hidden; /* Important for rounded corners */
+}
+
+/* Info Panel (Left Side) */
+.login-info {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/login-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 60px 40px;
+    color: var(--white);
+}
+
+.login-info h2 {
+    color: var(--white);
+    font-size: 2.2rem;
+    margin-top: 0;
+}
+
+.login-info p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    opacity: 0.9;
+}
+
+/* Form Container (Right Side) */
+.form-container {
+    /* Reset old styles */
+    max-width: none;
+    margin: 0;
+    box-shadow: none;
+    border-radius: 0;
+
+    /* Center the content */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* Make inputs and buttons full width again */
+.form-container input,
+.form-container button {
+    width: 100%;
+}
+
+@keyframes fadeInSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px); /* Start 20px down */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0); /* End at original position */
+  }
+}
+
+.fade-in {
+  /* 'fadeInSlideUp' is the animation name
+    '0.6s' is the duration
+    'ease-out' makes it slow down at the end
+    'forwards' makes it stay in the 'to' state
+  */
+  animation: fadeInSlideUp 0.6s ease-out forwards;
+}
+
+/* 3. Add a hover effect to buttons for fun */
+button, .btn {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover, .btn:hover {
+  transform: translateY(-2px); /* Lifts the button slightly */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
